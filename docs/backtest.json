@@ -1,10 +1,10 @@
 {
-"generatedAt": "2026-11-14T05:09+00:00",
+"generatedAt": "2026-12-02T18:28+00:00",
 "sample": false,
 "dataStart": "1997-01-02",
-"dataEnd": "2026-11-13",
+"dataEnd": "2026-12-01",
 "firstScored": "1999-01-04",
-"scoredDays": 7010,
+"scoredDays": 7021,
 "daysByLevel": [
 923,
 674,
@@ -64,10 +64,10 @@
 "symbol": "BAA10Y",
 "label": "Moody's Baa corporate spread over 10-year Treasury (BAA10Y)",
 "from": "1996-12-23",
-"until": "2023-11-14",
+"until": "2023-12-04",
 "scale": 0.689,
-"medianNow": 0.689,
-"overlapDays": 746
+"medianNow": 0.688,
+"overlapDays": 744
 },
 {
 "col": "CCC",
@@ -75,10 +75,10 @@
 "symbol": "BAA10Y",
 "label": "Moody's Baa corporate spread over 10-year Treasury (BAA10Y)",
 "from": "1996-12-23",
-"until": "2023-11-14",
+"until": "2023-12-04",
 "scale": 5.383,
-"medianNow": 5.385,
-"overlapDays": 746
+"medianNow": 5.379,
+"overlapDays": 744
 },
 {
 "col": "HY",
@@ -86,10 +86,10 @@
 "symbol": "BAA10Y",
 "label": "Moody's Baa corporate spread over 10-year Treasury (BAA10Y)",
 "from": "1996-12-23",
-"until": "2023-11-14",
+"until": "2023-12-04",
 "scale": 1.861,
-"medianNow": 1.86,
-"overlapDays": 746
+"medianNow": 1.859,
+"overlapDays": 744
 }
 ],
 "episodes": [
@@ -2677,7 +2677,7 @@
 },
 {
 "date": "2007-03-23",
-"score": 6,
+"score": 7,
 "level": 0
 },
 {
@@ -7027,12 +7027,12 @@
 },
 {
 "date": "2023-11-24",
-"score": 6,
+"score": 5,
 "level": 0
 },
 {
 "date": "2023-12-01",
-"score": 5,
+"score": 4,
 "level": 0
 },
 {
@@ -7804,6 +7804,21 @@
 "date": "2026-11-13",
 "score": 37,
 "level": 0
+},
+{
+"date": "2026-11-20",
+"score": 62,
+"level": 0
+},
+{
+"date": "2026-11-27",
+"score": 55,
+"level": 0
+},
+{
+"date": "2026-12-04",
+"score": 47,
+"level": 0
 }
 ],
 "correlation": {
@@ -7823,9 +7838,9 @@
 "DTCR": "2020-10-29",
 "BIZD": "2013-02-12",
 "BKLN": "2011-03-03",
-"BBB": "2023-11-14",
-"CCC": "2023-11-14",
-"HY": "2023-11-14"
+"BBB": "2023-12-04",
+"CCC": "2023-12-04",
+"HY": "2023-12-04"
 },
 "matrix": [
 [
@@ -7833,98 +7848,98 @@ null,
 0.91,
 0.96,
 0.72,
-0.67,
-0.44,
-0.27,
-0.39,
+0.63,
+0.54,
+0.28,
+0.38,
 0.76
 ],
 [
 0.91,
 null,
 0.87,
-0.63,
-0.52,
-0.63,
-0.31,
-0.44,
-0.59
+0.64,
+0.49,
+0.7,
+0.32,
+0.43,
+0.61
 ],
 [
 0.96,
 0.87,
 null,
 0.77,
-0.57,
-0.59,
-0.17,
+0.5,
+0.68,
+0.18,
 0.38,
-0.62
+0.63
 ],
 [
 0.72,
-0.63,
+0.64,
 0.77,
 null,
-0.43,
-0.67,
-0.19,
-0.35,
-0.42
+0.34,
+0.8,
+0.21,
+0.34,
+0.47
 ],
 [
-0.67,
-0.52,
-0.57,
-0.43,
-null,
-0.37,
-0.14,
-0.36,
-0.96
-],
-[
-0.44,
 0.63,
-0.59,
-0.67,
+0.49,
+0.5,
+0.34,
+null,
+0.33,
+0.16,
 0.37,
-null,
-0.45,
-0.15,
-0.41
+0.94
 ],
 [
-0.27,
-0.31,
-0.17,
-0.19,
-0.14,
-0.45,
+0.54,
+0.7,
+0.68,
+0.8,
+0.33,
 null,
-0.62,
-0.15
+0.47,
+0.13,
+0.44
 ],
 [
-0.39,
-0.44,
+0.28,
+0.32,
+0.18,
+0.21,
+0.16,
+0.47,
+null,
+0.61,
+0.18
+],
+[
 0.38,
-0.35,
-0.36,
-0.15,
-0.62,
+0.43,
+0.38,
+0.34,
+0.37,
+0.13,
+0.61,
 null,
-0.41
+0.4
 ],
 [
 0.76,
-0.59,
-0.62,
-0.42,
-0.96,
-0.41,
-0.15,
-0.41,
+0.61,
+0.63,
+0.47,
+0.94,
+0.44,
+0.18,
+0.4,
 null
 ]
 ]
@@ -8303,6 +8318,19 @@ null
 "complete": true,
 "inWindow": "2025 tariff shock",
 "maxScore": 72
+},
+{
+"start": "2026-11-20",
+"end": "2026-11-20",
+"tradingDays": 1,
+"ndxFromHighAtStart": -0.19841778134609023,
+"ndxPeak": "2026-10-06",
+"daysFromPeak": 45,
+"fwdWorst": 0.0,
+"verdict": "false",
+"complete": false,
+"inWindow": null,
+"maxScore": 62
 }
 ],
 "episodeRule": {
@@ -8324,7 +8352,21 @@ null
 "outOfSample": {
 "from": "2026-10-16",
 "alerts": [],
-"shocks": []
+"shocks": [
+{
+"start": "2026-11-20",
+"end": "2026-11-20",
+"tradingDays": 1,
+"ndxFromHighAtStart": -0.19841778134609023,
+"ndxPeak": "2026-10-06",
+"daysFromPeak": 45,
+"fwdWorst": 0.0,
+"verdict": "false",
+"complete": false,
+"inWindow": null,
+"maxScore": 62
+}
+]
 },
 "spreadStandIn": {
 "cols": [
@@ -8340,11 +8382,11 @@ null
 "HY": 1.861
 },
 "mediansNow": {
-"BBB": 0.689,
-"CCC": 5.385,
-"HY": 1.86
+"BBB": 0.688,
+"CCC": 5.379,
+"HY": 1.859
 },
-"until": "2023-11-14",
+"until": "2023-12-04",
 "weight": 0.22
 },
 "inSample": true,
@@ -8723,11 +8765,11 @@ null
 "firstShock": "2025-04-04"
 }
 ],
-"latestScore": 36,
+"latestScore": 43,
 "spliceStability": {
 "days": 30,
 "moved": [],
-"latestScore": 36
+"latestScore": 43
 },
 "comparison": [
 {
@@ -8986,19 +9028,19 @@ null
 "HY": 0.12
 },
 "streaksByLevel": [
-18,
+19,
 14,
 3,
 11
 ],
 "daysByLevel": [
-911,
+917,
 692,
 422,
 333
 ],
 "outsideByLevel": [
-3,
+4,
 1,
 0,
 1
@@ -9218,33 +9260,33 @@ null
 "sensitivity": [
 {
 "name": "Thresholds 20% tighter",
-"latestScore": 49,
+"latestScore": 58,
 "l4Episodes": [
 "Dot-com bust",
 "Global financial crisis",
 "COVID crash"
 ],
 "outsideByLevel": [
-6,
-4,
+7,
+5,
 0,
 0
 ],
 "streaksByLevel": [
+23,
 22,
-21,
 11,
 9
 ],
 "alertVerdicts": {
 "early": 9,
 "confirm": 1,
-"false": 8
+"false": 9
 }
 },
 {
 "name": "Current thresholds",
-"latestScore": 36,
+"latestScore": 43,
 "l4Episodes": [
 "Dot-com bust",
 "Global financial crisis"
@@ -9269,7 +9311,7 @@ null
 },
 {
 "name": "Thresholds 20% looser",
-"latestScore": 27,
+"latestScore": 32,
 "l4Episodes": [
 "Dot-com bust",
 "Global financial crisis"
