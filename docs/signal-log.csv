@@ -48,3 +48,4 @@ asOf,calculatedAt,modelVersion,score,band,prevScore,equity,financing,credit,aler
 2026-11-30,2026-11-30T22:53+00:00,1.4,47,ELEVATED,49,62.47,56.62,24.33,None,0,36,61,,0,snapshots/2026-11-30.json
 2026-11-30,2026-12-01T10:56+00:00,1.4,47,ELEVATED,49,62.47,56.62,24.33,None,0,36,61,,1,snapshots/2026-11-30.rev1.json
 2026-12-01,2026-12-01T21:40+00:00,1.4,43,ELEVATED,47,54.12,54.97,24.4,None,0,32,58,,0,snapshots/2026-12-01.json
+2026-12-01,2026-12-02T17:28+00:00,1.4,43,ELEVATED,47,54.12,54.97,23.01,None,0,32,58,,1,snapshots/2026-12-01.rev1.json

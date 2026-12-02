@@ -9,9 +9,9 @@
  "prevDate": "2026-11-30",
  "prevScore": 47,
  "pillars": {
-  "Equity": 54.1230946106153,
+  "Equity": 54.123037797977844,
   "Financing": 54.966426005802674,
-  "Credit": 24.396708713910172
+  "Credit": 23.00674732394878
  },
  "prevPillars": {
   "Equity": 62.46564794222228,
@@ -70,7 +70,7 @@
  "exitRule": {
   "rebound": 0.2,
   "recoveryMode": false,
-  "currentRebound": 0.09967593765954619
+  "currentRebound": 0.09967601357154754
  },
  "factors": [
   {
@@ -87,22 +87,22 @@
    "lastDate": "2026-12-01",
    "stale": false,
    "ref": 31224.4707,
-   "current": 27523.7676,
-   "move": -0.11851932209054239,
+   "current": 27523.7695,
+   "move": -0.11851926124083201,
    "triggerPrice": 23418.353025,
    "band": null,
-   "levelStress": 0.3425966104527119,
+   "levelStress": 0.34259630620416,
    "widenStress": null,
-   "stress": 0.3425966104527119,
+   "stress": 0.34259630620416,
    "status": "WATCH",
    "rationale": "The broad benchmark for large US tech and AI-exposed companies. A 25% fall from its 2-year high is a common bear-market yardstick.",
    "descriptor": "Large-cap tech benchmark",
-   "points": 6.166738988148814,
+   "points": 6.166733511674879,
    "maxPoints": 18.0,
    "plus10": {
     "kind": "price",
-    "drawdown": -0.2296304332016535,
-    "price": 24054.381966666668
+    "drawdown": -0.2296303723519431,
+    "price": 24054.383866666667
    },
    "prevStress": 0.4159906327891734,
    "spark": [
@@ -316,7 +316,7 @@
     },
     {
      "date": "2026-12-01",
-     "stress": 0.3425966104527119
+     "stress": 0.34259630620416
     }
    ]
   },
@@ -334,17 +334,17 @@
    "lastDate": "2026-12-01",
    "stale": false,
    "ref": 14634.7197,
-   "current": 9883.1855,
-   "move": -0.3246754497115514,
+   "current": 9883.1904,
+   "move": -0.32467511489133616,
    "triggerPrice": 8780.83182,
    "band": null,
-   "levelStress": 0.7489181657051711,
+   "levelStress": 0.748917049637787,
    "widenStress": null,
-   "stress": 0.7489181657051711,
+   "stress": 0.748917049637787,
    "status": "WARNING",
    "rationale": "Semiconductors are a major AI-infrastructure exposure and can be sensitive to changes in technology-sector risk appetite.",
    "descriptor": "Chip stocks",
-   "points": 13.48052698269308,
+   "points": 13.480506893480165,
    "maxPoints": 18.0,
    "plus10": null,
    "prevStress": 0.8501558409303414,
@@ -559,7 +559,7 @@
     },
     {
      "date": "2026-12-01",
-     "stress": 0.7489181657051711
+     "stress": 0.748917049637787
     }
    ]
   },
@@ -1060,11 +1060,11 @@
    "trigger": 250,
    "wcalm": 30,
    "wtrig": 100,
-   "lastDate": "2026-11-30",
+   "lastDate": "2026-12-01",
    "stale": false,
    "ref": 92,
-   "current": 121,
-   "move": 29,
+   "current": 120,
+   "move": 28,
    "triggerPrice": null,
    "band": null,
    "levelStress": 0.0,
@@ -1303,14 +1303,14 @@
    "trigger": 1500,
    "wcalm": 150,
    "wtrig": 500,
-   "lastDate": "2026-11-30",
+   "lastDate": "2026-12-01",
    "stale": false,
    "ref": 838,
-   "current": 1371,
-   "move": 533,
+   "current": 1353,
+   "move": 515,
    "triggerPrice": null,
    "band": null,
-   "levelStress": 0.785,
+   "levelStress": 0.755,
    "widenStress": 1.0,
    "stress": 1.0,
    "status": "TRIGGERED",
@@ -2036,20 +2036,20 @@
    "trigger": 600,
    "wcalm": 75,
    "wtrig": 250,
-   "lastDate": "2026-11-30",
+   "lastDate": "2026-12-01",
    "stale": false,
    "ref": 260,
-   "current": 360,
-   "move": 100,
+   "current": 351,
+   "move": 91,
    "triggerPrice": null,
    "band": "Normal",
    "levelStress": 0.0,
-   "widenStress": 0.14285714285714285,
-   "stress": 0.14285714285714285,
+   "widenStress": 0.09142857142857143,
+   "stress": 0.09142857142857143,
    "status": "WATCH",
    "rationale": "The broad junk-bond spread, the market-wide gauge of credit stress.",
    "descriptor": "Junk-bond borrowing costs",
-   "points": 1.4285714285714286,
+   "points": 0.9142857142857144,
    "maxPoints": 10.0,
    "plus10": null,
    "prevStress": 0.14285714285714285,
@@ -2264,7 +2264,7 @@
     },
     {
      "date": "2026-12-01",
-     "stress": 0.14285714285714285
+     "stress": 0.09142857142857143
     }
    ]
   }
@@ -2666,7 +2666,7 @@
    "date": "2026-02-25",
    "equity": 0.5663122551762745,
    "financing": 3.428571428571428,
-   "credit": 21.496434835164578,
+   "credit": 21.493486252414534,
    "score": 9
   },
   {
@@ -2960,7 +2960,7 @@
    "date": "2026-04-27",
    "equity": 0.0,
    "financing": 0.4444444444444444,
-   "credit": 23.17985662714401,
+   "credit": 23.178559202328383,
    "score": 9
   },
   {
@@ -3114,7 +3114,7 @@
    "date": "2026-05-28",
    "equity": 0.0,
    "financing": 1.9444444444444444,
-   "credit": 24.90153935747445,
+   "credit": 24.90024193265883,
    "score": 10
   },
   {
@@ -3170,7 +3170,7 @@
    "date": "2026-06-09",
    "equity": 4.242164824194562,
    "financing": 2.8333333333333335,
-   "credit": 24.90153935747445,
+   "credit": 24.90024193265883,
    "score": 12
   },
   {
@@ -4015,9 +4015,9 @@
   },
   {
    "date": "2026-12-01",
-   "equity": 54.1230946106153,
+   "equity": 54.123037797977844,
    "financing": 54.966426005802674,
-   "credit": 24.396708713910172,
+   "credit": 23.00674732394878,
    "score": 43
   }
  ],
@@ -4168,5 +4168,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-01T21:40+00:00"
+ "generatedAt": "2026-12-02T17:28+00:00"
 }

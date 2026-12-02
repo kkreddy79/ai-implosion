@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T21:40:55+00:00",
+ "generatedAt": "2026-12-02T17:28:53+00:00",
  "asOf": "2026-12-01",
  "source": "Yahoo Finance daily closes, split-adjusted, not dividend-adjusted",
  "summary": {
@@ -9,7 +9,7 @@
   "down50_25": 19,
   "down50": 19,
   "down75": 3,
-  "medianDay": 0.0467
+  "medianDay": 0.0457
  },
  "stocks": [
   {
@@ -19,13 +19,13 @@
    "g": "Chips",
    "ath": 2919000.0,
    "d": "2026-06-22",
-   "c": 1237000.0,
-   "asOf": "2026-11-30",
-   "dd": -0.5762,
-   "day": 0.1144,
+   "c": 1260000.0,
+   "asOf": "2026-12-01",
+   "dd": -0.5683,
+   "day": 0.0186,
    "ath25": 2919000.0,
    "d25": "2026-06-22",
-   "dd25": -0.5762,
+   "dd25": -0.5683,
    "old": false,
    "cur": "₩",
    "ipo": false
@@ -289,13 +289,13 @@
    "g": "Chips",
    "ath": 118.81,
    "d": "2024-03-13",
-   "c": 25.62,
+   "c": 25.63,
    "asOf": "2026-12-01",
    "dd": -0.7843,
-   "day": 0.0776,
+   "day": 0.0778,
    "ath25": 60.71,
    "d25": "2025-07-30",
-   "dd25": -0.5779,
+   "dd25": -0.5778,
    "old": true,
    "cur": "$",
    "ipo": false
@@ -307,13 +307,13 @@
    "g": "Chips",
    "ath": 291.88,
    "d": "2026-06-25",
-   "c": 93.87,
-   "asOf": "2026-12-01",
-   "dd": -0.6784,
-   "day": -0.0056,
+   "c": 94.39,
+   "asOf": "2026-11-19",
+   "dd": -0.6766,
+   "day": -0.0271,
    "ath25": 291.88,
    "d25": "2026-06-25",
-   "dd25": -0.6784,
+   "dd25": -0.6766,
    "old": false,
    "cur": "$",
    "ipo": false
@@ -919,13 +919,13 @@
    "id": "basket",
    "name": "AI basket as one portfolio",
    "symbol": "equal-weight",
-   "dd": -0.2754,
+   "dd": -0.275,
    "d": "2026-10-06",
-   "dd25": -0.2754,
+   "dd25": -0.275,
    "d25": "2026-10-06",
-   "day": 0.0449,
+   "day": 0.0454,
    "asOf": "2026-12-01",
-   "level": 244.87,
+   "level": 244.98,
    "since": "2025-01-01",
    "method": "equal-weight, rebalanced daily, price only, 100 on 2 Jan 2025"
   },
@@ -964,5 +964,7 @@
   }
  ],
  "missing": [],
- "notes": []
+ "notes": [
+  "Close not yet current for SNDK"
+ ]
 }
