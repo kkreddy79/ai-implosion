@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T21:34:56+00:00",
+ "generatedAt": "2026-12-04T11:05:06+00:00",
  "asOf": "2026-12-03",
  "source": "Yahoo Finance daily closes, split-adjusted, not dividend-adjusted",
  "summary": {
@@ -9,7 +9,7 @@
   "down50_25": 18,
   "down50": 18,
   "down75": 3,
-  "medianDay": 0.0131
+  "medianDay": 0.0112
  },
  "stocks": [
   {
@@ -19,13 +19,13 @@
    "g": "Chips",
    "ath": 2919000.0,
    "d": "2026-06-22",
-   "c": 1337000.0,
-   "asOf": "2026-12-03",
-   "dd": -0.542,
-   "day": 0.0356,
+   "c": 1253000.0,
+   "asOf": "2026-12-04",
+   "dd": -0.5707,
+   "day": -0.0628,
    "ath25": 2919000.0,
    "d25": "2026-06-22",
-   "dd25": -0.542,
+   "dd25": -0.5707,
    "old": false,
    "cur": "₩",
    "ipo": false
@@ -307,13 +307,13 @@
    "g": "Chips",
    "ath": 291.88,
    "d": "2026-06-25",
-   "c": 101.12,
-   "asOf": "2026-12-03",
-   "dd": -0.6536,
-   "day": 0.0712,
+   "c": 94.39,
+   "asOf": "2026-11-19",
+   "dd": -0.6766,
+   "day": -0.0271,
    "ath25": 291.88,
    "d25": "2026-06-25",
-   "dd25": -0.6536,
+   "dd25": -0.6766,
    "old": false,
    "cur": "$",
    "ipo": false
@@ -919,13 +919,13 @@
    "id": "basket",
    "name": "AI basket as one portfolio",
    "symbol": "equal-weight",
-   "dd": -0.2626,
+   "dd": -0.2636,
    "d": "2026-10-06",
-   "dd25": -0.2626,
+   "dd25": -0.2636,
    "d25": "2026-10-06",
-   "day": 0.0227,
+   "day": 0.0213,
    "asOf": "2026-12-03",
-   "level": 249.18,
+   "level": 248.84,
    "since": "2025-01-01",
    "method": "equal-weight, rebalanced daily, price only, 100 on 2 Jan 2025"
   },
@@ -964,5 +964,7 @@
   }
  ],
  "missing": [],
- "notes": []
+ "notes": [
+  "Close not yet current for SNDK"
+ ]
 }

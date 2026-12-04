@@ -9,7 +9,7 @@
  "prevDate": "2026-12-02",
  "prevScore": 44,
  "pillars": {
-  "Equity": 51.97737996625814,
+  "Equity": 51.977428308664685,
   "Financing": 54.22434539729658,
   "Credit": 21.894714452817293
  },
@@ -70,7 +70,7 @@
  "exitRule": {
   "rebound": 0.2,
   "recoveryMode": false,
-  "currentRebound": 0.10316088184255046
+  "currentRebound": 0.10316080193518062
  },
  "factors": [
   {
@@ -87,22 +87,22 @@
    "lastDate": "2026-12-03",
    "stale": false,
    "ref": 31224.4707,
-   "current": 27610.9922,
-   "move": -0.11572585280044478,
+   "current": 27610.9902,
+   "move": -0.11572591685277156,
    "triggerPrice": 23418.353025,
    "band": null,
-   "levelStress": 0.32862926400222386,
+   "levelStress": 0.32862958426385774,
    "widenStress": null,
-   "stress": 0.32862926400222386,
+   "stress": 0.32862958426385774,
    "status": "WATCH",
    "rationale": "The broad benchmark for large US tech and AI-exposed companies. A 25% fall from its 2-year high is a common bear-market yardstick.",
    "descriptor": "Large-cap tech benchmark",
-   "points": 5.91532675204003,
+   "points": 5.915332516749439,
    "maxPoints": 18.0,
    "plus10": {
     "kind": "price",
-    "drawdown": -0.2268369639115559,
-    "price": 24141.606566666665
+    "drawdown": -0.22683702796388266,
+    "price": 24141.604566666665
    },
    "prevStress": 0.3676101809789846,
    "spark": [
@@ -316,7 +316,7 @@
     },
     {
      "date": "2026-12-03",
-     "stress": 0.32862926400222386
+     "stress": 0.32862958426385774
     }
    ]
   },
@@ -334,17 +334,17 @@
    "lastDate": "2026-12-03",
    "stale": false,
    "ref": 14634.7197,
-   "current": 10002.2939,
-   "move": -0.3165366945839079,
+   "current": 10002.29,
+   "move": -0.31653696107346685,
    "triggerPrice": 8780.83182,
    "band": null,
-   "levelStress": 0.7217889819463594,
+   "levelStress": 0.7217898702448894,
    "widenStress": null,
-   "stress": 0.7217889819463594,
+   "stress": 0.7217898702448894,
    "status": "WARNING",
    "rationale": "Semiconductors are a major AI-infrastructure exposure and can be sensitive to changes in technology-sector risk appetite.",
    "descriptor": "Chip stocks",
-   "points": 12.99220167503447,
+   "points": 12.99221766440801,
    "maxPoints": 18.0,
    "plus10": null,
    "prevStress": 0.8073148427525624,
@@ -559,7 +559,7 @@
     },
     {
      "date": "2026-12-03",
-     "stress": 0.7217889819463594
+     "stress": 0.7217898702448894
     }
    ]
   },
@@ -4015,7 +4015,7 @@
   },
   {
    "date": "2026-12-03",
-   "equity": 51.97737996625814,
+   "equity": 51.977428308664685,
    "financing": 54.22434539729658,
    "credit": 21.894714452817293,
    "score": 41
@@ -4168,5 +4168,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-03T21:34+00:00"
+ "generatedAt": "2026-12-04T11:04+00:00"
 }
