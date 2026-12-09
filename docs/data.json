@@ -11,7 +11,7 @@
  "pillars": {
   "Equity": 69.62112410965995,
   "Financing": 57.44002803415632,
-  "Credit": 29.91998595815655
+  "Credit": 29.45666549483608
  },
  "prevPillars": {
   "Equity": 71.72952677144086,
@@ -1061,11 +1061,11 @@
    "trigger": 250,
    "wcalm": 30,
    "wtrig": 100,
-   "lastDate": "2026-12-07",
+   "lastDate": "2026-12-08",
    "stale": false,
    "ref": 92,
-   "current": 121,
-   "move": 29,
+   "current": 120,
+   "move": 28,
    "triggerPrice": null,
    "band": null,
    "levelStress": 0.0,
@@ -1304,14 +1304,14 @@
    "trigger": 1500,
    "wcalm": 150,
    "wtrig": 500,
-   "lastDate": "2026-12-07",
+   "lastDate": "2026-12-08",
    "stale": false,
    "ref": 838,
-   "current": 1364,
-   "move": 526,
+   "current": 1359,
+   "move": 521,
    "triggerPrice": null,
    "band": null,
-   "levelStress": 0.7733333333333333,
+   "levelStress": 0.765,
    "widenStress": 1.0,
    "stress": 1.0,
    "status": "TRIGGERED",
@@ -2037,20 +2037,20 @@
    "trigger": 600,
    "wcalm": 75,
    "wtrig": 250,
-   "lastDate": "2026-12-07",
+   "lastDate": "2026-12-08",
    "stale": false,
    "ref": 260,
-   "current": 363,
-   "move": 103,
+   "current": 360,
+   "move": 100,
    "triggerPrice": null,
    "band": "Normal",
    "levelStress": 0.0,
-   "widenStress": 0.16,
-   "stress": 0.16,
+   "widenStress": 0.14285714285714285,
+   "stress": 0.14285714285714285,
    "status": "WATCH",
    "rationale": "The broad junk-bond spread, the market-wide gauge of credit stress.",
    "descriptor": "Junk-bond borrowing costs",
-   "points": 1.6,
+   "points": 1.4285714285714286,
    "maxPoints": 10.0,
    "plus10": null,
    "prevStress": 0.16,
@@ -2265,7 +2265,7 @@
     },
     {
      "date": "2026-12-08",
-     "stress": 0.16
+     "stress": 0.14285714285714285
     }
    ]
   }
@@ -4018,7 +4018,7 @@
    "date": "2026-12-08",
    "equity": 69.62112410965995,
    "financing": 57.44002803415632,
-   "credit": 29.91998595815655,
+   "credit": 29.45666549483608,
    "score": 53
   }
  ],
@@ -4169,5 +4169,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-09T07:57+00:00"
+ "generatedAt": "2026-12-09T17:06+00:00"
 }
