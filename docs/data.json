@@ -11,7 +11,7 @@
  "pillars": {
   "Equity": 65.4518051201743,
   "Financing": 54.71906580296731,
-  "Credit": 29.45666549483608
+  "Credit": 30.228866267036853
  },
  "prevPillars": {
   "Equity": 69.62112410965995,
@@ -1061,7 +1061,7 @@
    "trigger": 250,
    "wcalm": 30,
    "wtrig": 100,
-   "lastDate": "2026-12-08",
+   "lastDate": "2026-12-09",
    "stale": false,
    "ref": 92,
    "current": 120,
@@ -1304,14 +1304,14 @@
    "trigger": 1500,
    "wcalm": 150,
    "wtrig": 500,
-   "lastDate": "2026-12-08",
+   "lastDate": "2026-12-09",
    "stale": false,
    "ref": 838,
-   "current": 1359,
-   "move": 521,
+   "current": 1369,
+   "move": 531,
    "triggerPrice": null,
    "band": null,
-   "levelStress": 0.765,
+   "levelStress": 0.7816666666666666,
    "widenStress": 1.0,
    "stress": 1.0,
    "status": "TRIGGERED",
@@ -2037,20 +2037,20 @@
    "trigger": 600,
    "wcalm": 75,
    "wtrig": 250,
-   "lastDate": "2026-12-08",
+   "lastDate": "2026-12-09",
    "stale": false,
    "ref": 260,
-   "current": 360,
-   "move": 100,
+   "current": 365,
+   "move": 105,
    "triggerPrice": null,
    "band": "Normal",
    "levelStress": 0.0,
-   "widenStress": 0.14285714285714285,
-   "stress": 0.14285714285714285,
+   "widenStress": 0.17142857142857143,
+   "stress": 0.17142857142857143,
    "status": "WATCH",
    "rationale": "The broad junk-bond spread, the market-wide gauge of credit stress.",
    "descriptor": "Junk-bond borrowing costs",
-   "points": 1.4285714285714286,
+   "points": 1.7142857142857144,
    "maxPoints": 10.0,
    "plus10": null,
    "prevStress": 0.14285714285714285,
@@ -2265,7 +2265,7 @@
     },
     {
      "date": "2026-12-09",
-     "stress": 0.14285714285714285
+     "stress": 0.17142857142857143
     }
    ]
   }
@@ -2632,7 +2632,7 @@
    "date": "2026-02-26",
    "equity": 0.6110800223838754,
    "financing": 4.285714285714286,
-   "credit": 26.580369229381535,
+   "credit": 26.58331781213158,
    "score": 11
   },
   {
@@ -2919,7 +2919,7 @@
    "date": "2026-04-27",
    "equity": 0.0,
    "financing": 0.4444444444444444,
-   "credit": 23.178559202328383,
+   "credit": 23.17985662714401,
    "score": 9
   },
   {
@@ -3073,7 +3073,7 @@
    "date": "2026-05-28",
    "equity": 0.0,
    "financing": 1.9444444444444444,
-   "credit": 24.90024193265883,
+   "credit": 24.90153935747445,
    "score": 10
   },
   {
@@ -3129,7 +3129,7 @@
    "date": "2026-06-09",
    "equity": 4.242164824194562,
    "financing": 2.8333333333333335,
-   "credit": 24.90024193265883,
+   "credit": 24.90153935747445,
    "score": 12
   },
   {
@@ -4018,7 +4018,7 @@
    "date": "2026-12-09",
    "equity": 65.4518051201743,
    "financing": 54.71906580296731,
-   "credit": 29.45666549483608,
+   "credit": 30.228866267036853,
    "score": 50
   }
  ],
@@ -4169,5 +4169,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-10T11:34+00:00"
+ "generatedAt": "2026-12-10T18:38+00:00"
 }
