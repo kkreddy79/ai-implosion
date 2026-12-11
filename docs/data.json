@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-10",
- "score": 57,
+ "score": 58,
  "band": "SEVERE",
  "triggers": "1 of 9",
  "factorCount": 9,
@@ -11,7 +11,7 @@
  "pillars": {
   "Equity": 77.06175067959681,
   "Financing": 57.68738823699171,
-  "Credit": 32.04526100890772
+  "Credit": 33.74410270774942
  },
  "prevPillars": {
   "Equity": 65.4518051201743,
@@ -1061,11 +1061,11 @@
    "trigger": 250,
    "wcalm": 30,
    "wtrig": 100,
-   "lastDate": "2026-12-09",
+   "lastDate": "2026-12-10",
    "stale": false,
    "ref": 92,
-   "current": 120,
-   "move": 28,
+   "current": 121,
+   "move": 29,
    "triggerPrice": null,
    "band": null,
    "levelStress": 0.0,
@@ -1304,14 +1304,14 @@
    "trigger": 1500,
    "wcalm": 150,
    "wtrig": 500,
-   "lastDate": "2026-12-09",
+   "lastDate": "2026-12-10",
    "stale": false,
    "ref": 838,
-   "current": 1369,
-   "move": 531,
+   "current": 1381,
+   "move": 543,
    "triggerPrice": null,
    "band": null,
-   "levelStress": 0.7816666666666666,
+   "levelStress": 0.8016666666666666,
    "widenStress": 1.0,
    "stress": 1.0,
    "status": "TRIGGERED",
@@ -2037,20 +2037,20 @@
    "trigger": 600,
    "wcalm": 75,
    "wtrig": 250,
-   "lastDate": "2026-12-09",
+   "lastDate": "2026-12-10",
    "stale": false,
    "ref": 260,
-   "current": 365,
-   "move": 105,
+   "current": 376,
+   "move": 116,
    "triggerPrice": null,
    "band": "Normal",
    "levelStress": 0.0,
-   "widenStress": 0.17142857142857143,
-   "stress": 0.17142857142857143,
+   "widenStress": 0.2342857142857143,
+   "stress": 0.2342857142857143,
    "status": "WATCH",
    "rationale": "The broad junk-bond spread, the market-wide gauge of credit stress.",
    "descriptor": "Junk-bond borrowing costs",
-   "points": 1.7142857142857144,
+   "points": 2.342857142857143,
    "maxPoints": 10.0,
    "plus10": null,
    "prevStress": 0.17142857142857143,
@@ -2265,7 +2265,7 @@
     },
     {
      "date": "2026-12-10",
-     "stress": 0.17142857142857143
+     "stress": 0.2342857142857143
     }
    ]
   }
@@ -4018,8 +4018,8 @@
    "date": "2026-12-10",
    "equity": 77.06175067959681,
    "financing": 57.68738823699171,
-   "credit": 32.04526100890772,
-   "score": 57
+   "credit": 33.74410270774942,
+   "score": 58
   }
  ],
  "weekly": [
@@ -4125,11 +4125,11 @@
   },
   {
    "weekEnding": "2026-12-11",
-   "high": 57
+   "high": 58
   }
  ],
  "scoreRange": {
-  "tight": 70,
+  "tight": 71,
   "loose": 44,
   "pct": 0.2
  },
@@ -4169,5 +4169,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-11T12:20+00:00"
+ "generatedAt": "2026-12-11T19:54+00:00"
 }
