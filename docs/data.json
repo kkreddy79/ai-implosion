@@ -9,7 +9,7 @@
  "prevDate": "2026-12-11",
  "prevScore": 55,
  "pillars": {
-  "Equity": 76.19722625445714,
+  "Equity": 76.1972526756442,
   "Financing": 58.76344929079033,
   "Credit": 32.02649865739037
  },
@@ -324,17 +324,17 @@
    "lastDate": "2026-12-14",
    "stale": false,
    "ref": 14634.7197,
-   "current": 8886.083,
-   "move": -0.39280811780768166,
+   "current": 8886.0801,
+   "move": -0.3928083159665846,
    "triggerPrice": 8780.83182,
    "band": null,
-   "levelStress": 0.9760270593589387,
+   "levelStress": 0.9760277198886153,
    "widenStress": null,
-   "stress": 0.9760270593589387,
+   "stress": 0.9760277198886153,
    "status": "WARNING",
    "rationale": "Semiconductors are a major AI-infrastructure exposure and can be sensitive to changes in technology-sector risk appetite.",
    "descriptor": "Chip stocks",
-   "points": 17.568487068460897,
+   "points": 17.568498957995075,
    "maxPoints": 18.0,
    "plus10": null,
    "prevStress": 0.911851635942163,
@@ -549,7 +549,7 @@
     },
     {
      "date": "2026-12-14",
-     "stress": 0.9760270593589387
+     "stress": 0.9760277198886153
     }
    ]
   },
@@ -2600,7 +2600,7 @@
    "date": "2026-02-26",
    "equity": 0.6110800223838754,
    "financing": 4.285714285714286,
-   "credit": 26.58331781213158,
+   "credit": 26.580369229381535,
    "score": 11
   },
   {
@@ -2887,7 +2887,7 @@
    "date": "2026-04-27",
    "equity": 0.0,
    "financing": 0.4444444444444444,
-   "credit": 23.178559202328383,
+   "credit": 23.17985662714401,
    "score": 9
   },
   {
@@ -3041,7 +3041,7 @@
    "date": "2026-05-28",
    "equity": 0.0,
    "financing": 1.9444444444444444,
-   "credit": 24.90024193265883,
+   "credit": 24.90153935747445,
    "score": 10
   },
   {
@@ -3097,7 +3097,7 @@
    "date": "2026-06-09",
    "equity": 4.242164824194562,
    "financing": 2.8333333333333335,
-   "credit": 24.90024193265883,
+   "credit": 24.90153935747445,
    "score": 12
   },
   {
@@ -4005,7 +4005,7 @@
   },
   {
    "date": "2026-12-14",
-   "equity": 76.19722625445714,
+   "equity": 76.1972526756442,
    "financing": 58.76344929079033,
    "credit": 32.02649865739037,
    "score": 57
@@ -4158,5 +4158,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-14T22:54+00:00"
+ "generatedAt": "2026-12-15T16:02+00:00"
 }
