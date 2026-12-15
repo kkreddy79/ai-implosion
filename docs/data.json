@@ -10,8 +10,8 @@
  "prevScore": 55,
  "pillars": {
   "Equity": 76.1972526756442,
-  "Financing": 58.76344929079033,
-  "Credit": 32.02649865739037
+  "Financing": 59.71583024317128,
+  "Credit": 32.798699429591146
  },
  "prevPillars": {
   "Equity": 70.71201422241327,
@@ -1050,20 +1050,20 @@
    "trigger": 250,
    "wcalm": 30,
    "wtrig": 100,
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-14",
    "stale": false,
    "ref": 92,
-   "current": 124,
-   "move": 32,
+   "current": 126,
+   "move": 34,
    "triggerPrice": null,
    "band": null,
    "levelStress": 0.0,
-   "widenStress": 0.02857142857142857,
-   "stress": 0.02857142857142857,
+   "widenStress": 0.05714285714285714,
+   "stress": 0.05714285714285714,
    "status": "WATCH",
    "rationale": "Borrowing spreads on the lowest tier of investment-grade corporate debt, where much large-company and AI-related issuance prices.",
    "descriptor": "Investment-grade borrowing costs",
-   "points": 0.17142857142857143,
+   "points": 0.34285714285714286,
    "maxPoints": 6.0,
    "plus10": null,
    "prevStress": 0.02857142857142857,
@@ -1278,7 +1278,7 @@
     },
     {
      "date": "2026-12-14",
-     "stress": 0.02857142857142857
+     "stress": 0.05714285714285714
     }
    ]
   },
@@ -1293,14 +1293,14 @@
    "trigger": 1500,
    "wcalm": 150,
    "wtrig": 500,
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-14",
    "stale": false,
    "ref": 838,
-   "current": 1380,
-   "move": 542,
+   "current": 1374,
+   "move": 536,
    "triggerPrice": null,
    "band": null,
-   "levelStress": 0.8,
+   "levelStress": 0.79,
    "widenStress": 1.0,
    "stress": 1.0,
    "status": "TRIGGERED",
@@ -2026,20 +2026,20 @@
    "trigger": 600,
    "wcalm": 75,
    "wtrig": 250,
-   "lastDate": "2026-12-11",
+   "lastDate": "2026-12-14",
    "stale": false,
    "ref": 260,
-   "current": 380,
-   "move": 120,
+   "current": 385,
+   "move": 125,
    "triggerPrice": null,
    "band": "Normal",
    "levelStress": 0.0,
-   "widenStress": 0.2571428571428571,
-   "stress": 0.2571428571428571,
+   "widenStress": 0.2857142857142857,
+   "stress": 0.2857142857142857,
    "status": "WATCH",
    "rationale": "The broad junk-bond spread, the market-wide gauge of credit stress.",
    "descriptor": "Junk-bond borrowing costs",
-   "points": 2.571428571428571,
+   "points": 2.857142857142857,
    "maxPoints": 10.0,
    "plus10": null,
    "prevStress": 0.2571428571428571,
@@ -2254,7 +2254,7 @@
     },
     {
      "date": "2026-12-14",
-     "stress": 0.2571428571428571
+     "stress": 0.2857142857142857
     }
    ]
   }
@@ -2600,7 +2600,7 @@
    "date": "2026-02-26",
    "equity": 0.6110800223838754,
    "financing": 4.285714285714286,
-   "credit": 26.580369229381535,
+   "credit": 26.58331781213158,
    "score": 11
   },
   {
@@ -4006,8 +4006,8 @@
   {
    "date": "2026-12-14",
    "equity": 76.1972526756442,
-   "financing": 58.76344929079033,
-   "credit": 32.02649865739037,
+   "financing": 59.71583024317128,
+   "credit": 32.798699429591146,
    "score": 57
   }
  ],
@@ -4118,7 +4118,7 @@
   }
  ],
  "scoreRange": {
-  "tight": 70,
+  "tight": 71,
   "loose": 44,
   "pct": 0.2
  },
@@ -4158,5 +4158,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-15T16:02+00:00"
+ "generatedAt": "2026-12-15T17:03+00:00"
 }
