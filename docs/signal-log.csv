@@ -70,3 +70,4 @@ asOf,calculatedAt,modelVersion,score,band,prevScore,equity,financing,credit,aler
 2026-12-14,2026-12-14T22:54+00:00,1.4,57,SEVERE,55,76.2,58.76,32.03,L1,0,44,70,,0,snapshots/2026-12-14.json
 2026-12-14,2026-12-15T16:02+00:00,1.4,57,SEVERE,55,76.2,58.76,32.03,L1,0,44,70,,1,snapshots/2026-12-14.rev1.json
 2026-12-14,2026-12-15T17:03+00:00,1.4,57,SEVERE,55,76.2,59.72,32.8,L1,0,44,71,,2,snapshots/2026-12-14.rev2.json
+2026-12-15,2026-12-15T22:53+00:00,1.4,59,SEVERE,57,78.28,58.56,35.78,L1,0,45,73,,0,snapshots/2026-12-15.json
