@@ -9,7 +9,7 @@
  "prevDate": "2026-12-15",
  "prevScore": 60,
  "pillars": {
-  "Equity": 68.89122854857214,
+  "Equity": 68.89124071851424,
   "Financing": 57.205168355857104,
   "Credit": 37.61761480309819
  },
@@ -64,7 +64,7 @@
  "exitRule": {
   "rebound": 0.2,
   "recoveryMode": false,
-  "currentRebound": 0.048891368148215264
+  "currentRebound": 0.04889129223621391
  },
  "factors": [
   {
@@ -81,17 +81,17 @@
    "lastDate": "2026-12-16",
    "stale": false,
    "ref": 31224.4707,
-   "current": 26252.6816,
-   "move": -0.15922732999281874,
+   "current": 26252.6797,
+   "move": -0.15922739084252924,
    "triggerPrice": 23418.353025,
    "band": null,
-   "levelStress": 0.5461366499640937,
+   "levelStress": 0.5461369542126462,
    "widenStress": null,
-   "stress": 0.5461366499640937,
+   "stress": 0.5461369542126462,
    "status": "WARNING",
    "rationale": "The broad benchmark for large US tech and AI-exposed companies. A 25% fall from its 2-year high is a common bear-market yardstick.",
    "descriptor": "Large-cap tech benchmark",
-   "points": 9.830459699353687,
+   "points": 9.830465175827632,
    "maxPoints": 18.0,
    "plus10": null,
    "prevStress": 0.6300774003192308,
@@ -306,7 +306,7 @@
     },
     {
      "date": "2026-12-16",
-     "stress": 0.5461366499640937
+     "stress": 0.5461369542126462
     }
    ]
   },
@@ -2579,7 +2579,7 @@
    "date": "2026-02-25",
    "equity": 0.5663122551762745,
    "financing": 3.428571428571428,
-   "credit": 21.496434835164578,
+   "credit": 21.493486252414534,
    "score": 9
   },
   {
@@ -2873,7 +2873,7 @@
    "date": "2026-04-27",
    "equity": 0.0,
    "financing": 0.4444444444444444,
-   "credit": 23.178559202328383,
+   "credit": 23.17985662714401,
    "score": 9
   },
   {
@@ -3027,7 +3027,7 @@
    "date": "2026-05-28",
    "equity": 0.0,
    "financing": 1.9444444444444444,
-   "credit": 24.90024193265883,
+   "credit": 24.90153935747445,
    "score": 10
   },
   {
@@ -3083,7 +3083,7 @@
    "date": "2026-06-09",
    "equity": 4.242164824194562,
    "financing": 2.8333333333333335,
-   "credit": 24.90024193265883,
+   "credit": 24.90153935747445,
    "score": 12
   },
   {
@@ -4005,7 +4005,7 @@
   },
   {
    "date": "2026-12-16",
-   "equity": 68.89122854857214,
+   "equity": 68.89124071851424,
    "financing": 57.205168355857104,
    "credit": 37.61761480309819,
    "score": 55
@@ -4158,5 +4158,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-17T02:29+00:00"
+ "generatedAt": "2026-12-17T10:13+00:00"
 }
