@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-17",
- "score": 46,
+ "score": 49,
  "band": "ELEVATED",
  "triggers": "1 of 9",
  "factorCount": 9,
@@ -9,9 +9,9 @@
  "prevDate": "2026-12-16",
  "prevScore": 55,
  "pillars": {
-  "Equity": 51.384021626097024,
-  "Financing": 54.300769393297585,
-  "Credit": 35.62208223390922
+  "Equity": 54.121404004197956,
+  "Financing": 57.68135883204759,
+  "Credit": 37.30873449421787
  },
  "prevPillars": {
   "Equity": 68.89124071851424,
@@ -59,6 +59,11 @@
    "name": "CCC high-yield spread (bp)",
    "col": "CCC",
    "stress": 1.0
+  },
+  {
+   "name": "BDC (private credit) ETF",
+   "col": "BIZD",
+   "stress": 0.7656083912247377
   }
  ],
  "shock": {
@@ -574,20 +579,20 @@
    "trigger": -0.3,
    "wcalm": null,
    "wtrig": null,
-   "lastDate": "2026-12-17",
+   "lastDate": "2026-12-16",
    "stale": false,
    "ref": 70.14,
-   "current": 58.15,
-   "move": -0.17094382663244945,
+   "current": 55.75,
+   "move": -0.2051611063587112,
    "triggerPrice": 49.098,
    "band": null,
-   "levelStress": 0.4837753065297978,
+   "levelStress": 0.6206444254348449,
    "widenStress": null,
-   "stress": 0.4837753065297978,
-   "status": "WATCH",
+   "stress": 0.6206444254348449,
+   "status": "WARNING",
    "rationale": "A basket of AI and big-data companies. It moves closely with the Nasdaq-100, so it carries a smaller weight.",
    "descriptor": "AI & big-data stocks",
-   "points": 4.35397775876818,
+   "points": 5.585799828913604,
    "maxPoints": 9.0,
    "plus10": null,
    "prevStress": 0.6206444254348449,
@@ -802,7 +807,7 @@
     },
     {
      "date": "2026-12-17",
-     "stress": 0.4837753065297978
+     "stress": 0.6206444254348449
     }
    ]
   },
@@ -817,20 +822,20 @@
    "trigger": -0.35,
    "wcalm": null,
    "wtrig": null,
-   "lastDate": "2026-12-17",
+   "lastDate": "2026-12-16",
    "stale": false,
    "ref": 32.3415,
-   "current": 24.83,
-   "move": -0.2322557704497319,
+   "current": 24.01,
+   "move": -0.2576101912403569,
    "triggerPrice": 21.021975000000005,
    "band": null,
-   "levelStress": 0.5290230817989277,
+   "levelStress": 0.6304407649614276,
    "widenStress": null,
-   "stress": 0.5290230817989277,
+   "stress": 0.6304407649614276,
    "status": "WARNING",
    "rationale": "Data-center and digital-infrastructure companies: the physical AI build-out that much of the new debt is financing. Equity prices also reflect broader stock-market moves.",
    "descriptor": "Data-center infrastructure stocks",
-   "points": 3.1741384907935655,
+   "points": 3.7826445897685654,
    "maxPoints": 6.0,
    "plus10": null,
    "prevStress": 0.6304407649614276,
@@ -1045,7 +1050,7 @@
     },
     {
      "date": "2026-12-17",
-     "stress": 0.5290230817989277
+     "stress": 0.6304407649614276
     }
    ]
   },
@@ -1546,20 +1551,20 @@
    "trigger": -0.25,
    "wcalm": null,
    "wtrig": null,
-   "lastDate": "2026-12-17",
+   "lastDate": "2026-12-16",
    "stale": false,
    "ref": 14.5819,
-   "current": 11.75,
-   "move": -0.19420651629760177,
+   "current": 11.62,
+   "move": -0.20312167824494753,
    "triggerPrice": 10.936425,
    "band": null,
-   "levelStress": 0.7210325814880089,
+   "levelStress": 0.7656083912247377,
    "widenStress": null,
-   "stress": 0.7210325814880089,
+   "stress": 0.7656083912247377,
    "status": "WARNING",
    "rationale": "Listed business development companies (BDCs), a market proxy for private credit, a major lender to growth and tech firms. Their share prices reflect credit concerns and broader stock-market moves.",
    "descriptor": "Listed BDCs \u00b7 private-credit proxy",
-   "points": 10.094456140832126,
+   "points": 10.71851747714633,
    "maxPoints": 14.000000000000002,
    "plus10": null,
    "prevStress": 0.7656083912247377,
@@ -1774,7 +1779,7 @@
     },
     {
      "date": "2026-12-17",
-     "stress": 0.7210325814880089
+     "stress": 0.7656083912247377
     }
    ]
   },
@@ -1789,12 +1794,12 @@
    "trigger": -0.08,
    "wcalm": null,
    "wtrig": null,
-   "lastDate": "2026-12-17",
+   "lastDate": "2026-12-16",
    "stale": false,
-   "ref": 20.55,
-   "current": 20.55,
+   "ref": 20.54,
+   "current": 20.54,
    "move": 0.0,
-   "triggerPrice": 18.906000000000002,
+   "triggerPrice": 18.8968,
    "band": null,
    "levelStress": 0.0,
    "widenStress": null,
@@ -1807,7 +1812,7 @@
    "plus10": {
     "kind": "price",
     "drawdown": -0.06615384615384616,
-    "price": 19.190538461538463
+    "price": 19.1812
    },
    "prevStress": 0.0,
    "spark": [
@@ -4015,10 +4020,10 @@
   },
   {
    "date": "2026-12-17",
-   "equity": 51.384021626097024,
-   "financing": 54.300769393297585,
-   "credit": 35.62208223390922,
-   "score": 46
+   "equity": 54.121404004197956,
+   "financing": 57.68135883204759,
+   "credit": 37.30873449421787,
+   "score": 49
   }
  ],
  "weekly": [
@@ -4128,8 +4133,8 @@
   }
  ],
  "scoreRange": {
-  "tight": 62,
-  "loose": 34,
+  "tight": 65,
+  "loose": 36,
   "pct": 0.2
  },
  "sample": false,
@@ -4168,5 +4173,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-17T22:54+00:00"
+ "generatedAt": "2026-12-18T01:30+00:00"
 }
