@@ -1794,12 +1794,12 @@
    "trigger": -0.08,
    "wcalm": null,
    "wtrig": null,
-   "lastDate": "2026-12-16",
+   "lastDate": "2026-12-17",
    "stale": false,
-   "ref": 20.54,
-   "current": 20.54,
+   "ref": 20.55,
+   "current": 20.55,
    "move": 0.0,
-   "triggerPrice": 18.8968,
+   "triggerPrice": 18.906000000000002,
    "band": null,
    "levelStress": 0.0,
    "widenStress": null,
@@ -1812,7 +1812,7 @@
    "plus10": {
     "kind": "price",
     "drawdown": -0.06615384615384616,
-    "price": 19.1812
+    "price": 19.190538461538463
    },
    "prevStress": 0.0,
    "spark": [
@@ -2594,7 +2594,7 @@
    "date": "2026-02-26",
    "equity": 0.6110800223838754,
    "financing": 4.285714285714286,
-   "credit": 26.580369229381535,
+   "credit": 26.58331781213158,
    "score": 11
   },
   {
@@ -4173,5 +4173,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-18T01:30+00:00"
+ "generatedAt": "2026-12-18T02:45+00:00"
 }
