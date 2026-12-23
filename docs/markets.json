@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:40:11+00:00",
+ "generatedAt": "2026-12-23T10:34:06+00:00",
  "source": "Yahoo Finance daily closes",
  "assets": [
   {
@@ -7,7 +7,7 @@
    "name": "Nifty 50",
    "symbol": "^NSEI",
    "unit": "index",
-   "close": 25409.5996,
+   "close": 25526.0,
    "asOf": "2026-12-23",
    "closes": [
     [
@@ -188,7 +188,7 @@
     ],
     [
      "2026-12-23",
-     25409.5996
+     25526.0
     ]
    ]
   },
