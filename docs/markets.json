@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T02:37:34+00:00",
+ "generatedAt": "2026-12-25T10:53:23+00:00",
  "source": "Yahoo Finance daily closes",
  "assets": [
   {
@@ -577,7 +577,7 @@
    "name": "Brent crude",
    "symbol": "BZ=F",
    "unit": "usd",
-   "close": 88.22,
+   "close": 90.8,
    "asOf": "2026-12-24",
    "closes": [
     [
@@ -758,7 +758,7 @@
     ],
     [
      "2026-12-24",
-     88.22
+     90.8
     ]
    ]
   },

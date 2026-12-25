@@ -9,7 +9,7 @@
  "prevDate": "2026-12-23",
  "prevScore": 41,
  "pillars": {
-  "Equity": 49.63335420404902,
+  "Equity": 49.63339279517814,
   "Financing": 48.582032667743,
   "Credit": 24.013735386396004
  },
@@ -58,7 +58,7 @@
   {
    "name": "Semiconductors",
    "col": "SOX",
-   "stress": 0.780790453631533
+   "stress": 0.780791114161209
   },
   {
    "name": "CCC high-yield spread (bp)",
@@ -75,7 +75,7 @@
  "exitRule": {
   "rebound": 0.2,
   "recoveryMode": false,
-  "currentRebound": 0.11884348225849628
+  "currentRebound": 0.11884340634649493
  },
  "factors": [
   {
@@ -92,22 +92,22 @@
    "lastDate": "2026-12-24",
    "stale": false,
    "ref": 31224.4707,
-   "current": 28003.5117,
-   "move": -0.10315495916476825,
+   "current": 28003.5098,
+   "move": -0.10315502001447863,
    "triggerPrice": 23418.353025,
    "band": null,
-   "levelStress": 0.26577479582384117,
+   "levelStress": 0.2657751000723931,
    "widenStress": null,
-   "stress": 0.26577479582384117,
+   "stress": 0.2657751000723931,
    "status": "WATCH",
    "rationale": "The broad benchmark for large US tech and AI-exposed companies. A 25% fall from its 2-year high is a common bear-market yardstick.",
    "descriptor": "Large-cap tech benchmark",
-   "points": 4.783946324829141,
+   "points": 4.7839518013030755,
    "maxPoints": 18.0,
    "plus10": {
     "kind": "price",
-    "drawdown": -0.21426607027587935,
-    "price": 24534.126066666664
+    "drawdown": -0.21426613112558973,
+    "price": 24534.124166666665
    },
    "prevStress": 0.2879485263780625,
    "spark": [
@@ -321,7 +321,7 @@
     },
     {
      "date": "2026-12-24",
-     "stress": 0.26577479582384117
+     "stress": 0.2657751000723931
     }
    ]
   },
@@ -339,17 +339,17 @@
    "lastDate": "2026-12-24",
    "stale": false,
    "ref": 14634.7197,
-   "current": 9743.2529,
-   "move": -0.33423713608945993,
+   "current": 9743.25,
+   "move": -0.33423733424836277,
    "triggerPrice": 8780.83182,
    "band": null,
-   "levelStress": 0.780790453631533,
+   "levelStress": 0.780791114161209,
    "widenStress": null,
-   "stress": 0.780790453631533,
+   "stress": 0.780791114161209,
    "status": "WARNING",
    "rationale": "Semiconductors are a major AI-infrastructure exposure and can be sensitive to changes in technology-sector risk appetite.",
    "descriptor": "Chip stocks",
-   "points": 14.054228165367594,
+   "points": 14.054240054901761,
    "maxPoints": 18.0,
    "plus10": null,
    "prevStress": 0.7607430135246568,
@@ -564,7 +564,7 @@
     },
     {
      "date": "2026-12-24",
-     "stress": 0.780790453631533
+     "stress": 0.780791114161209
     }
    ]
   },
@@ -4027,7 +4027,7 @@
   },
   {
    "date": "2026-12-24",
-   "equity": 49.63335420404902,
+   "equity": 49.63339279517814,
    "financing": 48.582032667743,
    "credit": 24.013735386396004,
    "score": 40
@@ -4180,5 +4180,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-25T02:37+00:00"
+ "generatedAt": "2026-12-25T10:53+00:00"
 }
