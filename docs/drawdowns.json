@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T04:14:34+00:00",
+ "generatedAt": "2026-12-29T11:24:16+00:00",
  "asOf": "2026-12-28",
  "source": "Yahoo Finance daily closes, split-adjusted, not dividend-adjusted",
  "summary": {
@@ -9,7 +9,7 @@
   "down50_25": 21,
   "down50": 21,
   "down75": 3,
-  "medianDay": -0.0004
+  "medianDay": -0.0001
  },
  "stocks": [
   {
@@ -19,13 +19,13 @@
    "g": "Chips",
    "ath": 2919000.0,
    "d": "2026-06-22",
-   "c": 1134000.0,
-   "asOf": "2026-12-28",
-   "dd": -0.6115,
-   "day": -0.0374,
+   "c": 1157000.0,
+   "asOf": "2026-12-29",
+   "dd": -0.6036,
+   "day": 0.0203,
    "ath25": 2919000.0,
    "d25": "2026-06-22",
-   "dd25": -0.6115,
+   "dd25": -0.6036,
    "old": false,
    "cur": "₩",
    "ipo": false
