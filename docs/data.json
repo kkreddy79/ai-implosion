@@ -9,7 +9,7 @@
  "prevDate": "2026-12-28",
  "prevScore": 40,
  "pillars": {
-  "Equity": 53.2234292232236,
+  "Equity": 53.22340280203653,
   "Financing": 50.51394235476607,
   "Credit": 23.869879323755864
  },
@@ -58,7 +58,7 @@
   {
    "name": "Semiconductors",
    "col": "SOX",
-   "stress": 0.8054933524509753
+   "stress": 0.8054926919212988
   },
   {
    "name": "CCC high-yield spread (bp)",
@@ -339,17 +339,17 @@
    "lastDate": "2026-12-29",
    "stale": false,
    "ref": 14634.7197,
-   "current": 9634.7969,
-   "move": -0.34164800573529264,
+   "current": 9634.7998,
+   "move": -0.3416478075763897,
    "triggerPrice": 8780.83182,
    "band": null,
-   "levelStress": 0.8054933524509753,
+   "levelStress": 0.8054926919212988,
    "widenStress": null,
-   "stress": 0.8054933524509753,
+   "stress": 0.8054926919212988,
    "status": "WARNING",
    "rationale": "Semiconductors are a major AI-infrastructure exposure and can be sensitive to changes in technology-sector risk appetite.",
    "descriptor": "Chip stocks",
-   "points": 14.498880344117554,
+   "points": 14.498868454583377,
    "maxPoints": 18.0,
    "plus10": null,
    "prevStress": 0.7621549982038035,
@@ -564,7 +564,7 @@
     },
     {
      "date": "2026-12-29",
-     "stress": 0.8054933524509753
+     "stress": 0.8054926919212988
     }
    ]
   },
@@ -1687,7 +1687,7 @@
     },
     {
      "date": "2026-07-24",
-     "stress": 0.6621750696910952
+     "stress": 0.6621396935006865
     },
     {
      "date": "2026-07-31",
@@ -3259,7 +3259,7 @@
    "date": "2026-07-24",
    "equity": 28.708500611066768,
    "financing": 10.11174497163089,
-   "credit": 25.05527290723063,
+   "credit": 25.053934348674627,
    "score": 24
   },
   {
@@ -4020,7 +4020,7 @@
   },
   {
    "date": "2026-12-29",
-   "equity": 53.2234292232236,
+   "equity": 53.22340280203653,
    "financing": 50.51394235476607,
    "credit": 23.869879323755864,
    "score": 42
@@ -4173,5 +4173,5 @@
   "outOfSampleFrom": "2026-10-16"
  },
  "notes": [],
- "generatedAt": "2026-12-30T02:44+00:00"
+ "generatedAt": "2026-12-30T10:59+00:00"
 }
