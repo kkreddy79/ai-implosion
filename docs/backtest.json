@@ -1,18 +1,18 @@
 {
-"generatedAt": "2026-12-02T18:28+00:00",
+"generatedAt": "2027-01-02T03:40+00:00",
 "sample": false,
 "dataStart": "1997-01-02",
-"dataEnd": "2026-12-01",
+"dataEnd": "2026-12-31",
 "firstScored": "1999-01-04",
-"scoredDays": 7021,
+"scoredDays": 7042,
 "daysByLevel": [
-923,
+931,
 674,
 441,
 375
 ],
 "streaksByLevel": [
-24,
+25,
 10,
 5,
 6
@@ -64,10 +64,10 @@
 "symbol": "BAA10Y",
 "label": "Moody's Baa corporate spread over 10-year Treasury (BAA10Y)",
 "from": "1996-12-23",
-"until": "2023-12-04",
+"until": "2024-01-02",
 "scale": 0.689,
-"medianNow": 0.688,
-"overlapDays": 744
+"medianNow": 0.689,
+"overlapDays": 747
 },
 {
 "col": "CCC",
@@ -75,10 +75,10 @@
 "symbol": "BAA10Y",
 "label": "Moody's Baa corporate spread over 10-year Treasury (BAA10Y)",
 "from": "1996-12-23",
-"until": "2023-12-04",
+"until": "2024-01-02",
 "scale": 5.383,
-"medianNow": 5.379,
-"overlapDays": 744
+"medianNow": 5.392,
+"overlapDays": 747
 },
 {
 "col": "HY",
@@ -86,10 +86,10 @@
 "symbol": "BAA10Y",
 "label": "Moody's Baa corporate spread over 10-year Treasury (BAA10Y)",
 "from": "1996-12-23",
-"until": "2023-12-04",
+"until": "2024-01-02",
 "scale": 1.861,
-"medianNow": 1.859,
-"overlapDays": 744
+"medianNow": 1.86,
+"overlapDays": 747
 }
 ],
 "episodes": [
@@ -532,6 +532,13 @@
 "days": 5,
 "activeDays": 5,
 "score": 61
+},
+{
+"level": "L1",
+"date": "2026-12-07",
+"days": 8,
+"activeDays": 8,
+"score": 53
 }
 ],
 "timeline": [
@@ -572,7 +579,7 @@
 },
 {
 "date": "1999-02-26",
-"score": 30,
+"score": 29,
 "level": 0
 },
 {
@@ -7042,7 +7049,7 @@
 },
 {
 "date": "2023-12-15",
-"score": 4,
+"score": 3,
 "level": 0
 },
 {
@@ -7207,12 +7214,12 @@
 },
 {
 "date": "2024-08-02",
-"score": 16,
+"score": 17,
 "level": 0
 },
 {
 "date": "2024-08-09",
-"score": 24,
+"score": 25,
 "level": 0
 },
 {
@@ -7817,7 +7824,27 @@
 },
 {
 "date": "2026-12-04",
-"score": 47,
+"score": 48,
+"level": 0
+},
+{
+"date": "2026-12-11",
+"score": 58,
+"level": 1
+},
+{
+"date": "2026-12-18",
+"score": 60,
+"level": 1
+},
+{
+"date": "2026-12-25",
+"score": 43,
+"level": 0
+},
+{
+"date": "2027-01-01",
+"score": 46,
 "level": 0
 }
 ],
@@ -7838,108 +7865,108 @@
 "DTCR": "2020-10-29",
 "BIZD": "2013-02-12",
 "BKLN": "2011-03-03",
-"BBB": "2023-12-04",
-"CCC": "2023-12-04",
-"HY": "2023-12-04"
+"BBB": "2024-01-02",
+"CCC": "2024-01-02",
+"HY": "2024-01-02"
 },
 "matrix": [
 [
 null,
-0.91,
+0.9,
 0.96,
 0.72,
+0.6,
 0.63,
-0.54,
 0.28,
 0.38,
-0.76
+0.79
 ],
 [
-0.91,
+0.9,
 null,
-0.87,
-0.64,
-0.49,
-0.7,
-0.32,
-0.43,
-0.61
+0.86,
+0.65,
+0.45,
+0.78,
+0.34,
+0.41,
+0.66
 ],
 [
 0.96,
-0.87,
+0.86,
 null,
 0.77,
-0.5,
-0.68,
-0.18,
-0.38,
-0.63
+0.47,
+0.74,
+0.19,
+0.37,
+0.67
 ],
 [
 0.72,
-0.64,
+0.65,
 0.77,
 null,
-0.34,
-0.8,
-0.21,
-0.34,
-0.47
+0.33,
+0.92,
+0.23,
+0.33,
+0.58
+],
+[
+0.6,
+0.45,
+0.47,
+0.33,
+null,
+0.3,
+0.16,
+0.37,
+0.91
 ],
 [
 0.63,
-0.49,
-0.5,
-0.34,
+0.78,
+0.74,
+0.92,
+0.3,
 null,
-0.33,
-0.16,
-0.37,
-0.94
-],
-[
-0.54,
-0.7,
-0.68,
-0.8,
-0.33,
-null,
-0.47,
-0.13,
-0.44
+0.51,
+0.1,
+0.51
 ],
 [
 0.28,
-0.32,
-0.18,
-0.21,
-0.16,
-0.47,
-null,
-0.61,
-0.18
-],
-[
-0.38,
-0.43,
-0.38,
 0.34,
-0.37,
-0.13,
-0.61,
+0.19,
+0.23,
+0.16,
+0.51,
 null,
-0.4
+0.6,
+0.24
 ],
 [
-0.76,
-0.61,
-0.63,
-0.47,
-0.94,
-0.44,
-0.18,
-0.4,
+0.38,
+0.41,
+0.37,
+0.33,
+0.37,
+0.1,
+0.6,
+null,
+0.37
+],
+[
+0.79,
+0.66,
+0.67,
+0.58,
+0.91,
+0.51,
+0.24,
+0.37,
 null
 ]
 ]
@@ -8173,6 +8200,22 @@ null
 "L1": "2022-05-09",
 "L3": "2022-09-26"
 }
+},
+{
+"start": "2026-12-07",
+"end": "2026-12-16",
+"tradingDays": 8,
+"ndxFromHighAtStart": -0.15277411892205428,
+"ndxPeak": "2026-10-06",
+"daysFromPeak": 62,
+"fwdWorst": -0.02743230779520256,
+"verdict": "false",
+"complete": false,
+"inWindow": null,
+"maxLevel": 1,
+"levels": {
+"L1": "2026-12-07"
+}
 }
 ],
 "shockEpisodes": [
@@ -8351,7 +8394,24 @@ null
 ],
 "outOfSample": {
 "from": "2026-10-16",
-"alerts": [],
+"alerts": [
+{
+"start": "2026-12-07",
+"end": "2026-12-16",
+"tradingDays": 8,
+"ndxFromHighAtStart": -0.15277411892205428,
+"ndxPeak": "2026-10-06",
+"daysFromPeak": 62,
+"fwdWorst": -0.02743230779520256,
+"verdict": "false",
+"complete": false,
+"inWindow": null,
+"maxLevel": 1,
+"levels": {
+"L1": "2026-12-07"
+}
+}
+],
 "shocks": [
 {
 "start": "2026-11-20",
@@ -8382,11 +8442,11 @@ null
 "HY": 1.861
 },
 "mediansNow": {
-"BBB": 0.688,
-"CCC": 5.379,
-"HY": 1.859
+"BBB": 0.689,
+"CCC": 5.392,
+"HY": 1.86
 },
-"until": "2023-12-04",
+"until": "2024-01-02",
 "weight": 0.22
 },
 "inSample": true,
@@ -8558,6 +8618,13 @@ null
 "fwdWorst": -0.09041711459082524,
 "kind": "during",
 "complete": true
+},
+{
+"level": "L1",
+"date": "2026-12-07",
+"fwdWorst": -0.02743230779520256,
+"kind": "false",
+"complete": false
 },
 {
 "level": "L2",
@@ -8765,11 +8832,11 @@ null
 "firstShock": "2025-04-04"
 }
 ],
-"latestScore": 43,
+"latestScore": 46,
 "spliceStability": {
 "days": 30,
 "moved": [],
-"latestScore": 43
+"latestScore": 46
 },
 "comparison": [
 {
@@ -8786,19 +8853,19 @@ null
 "HY": 0.1
 },
 "streaksByLevel": [
-24,
+25,
 10,
 5,
 6
 ],
 "daysByLevel": [
-923,
+931,
 674,
 441,
 375
 ],
 "outsideByLevel": [
-3,
+4,
 1,
 0,
 0
@@ -9028,19 +9095,19 @@ null
 "HY": 0.12
 },
 "streaksByLevel": [
-19,
+20,
 14,
 3,
 11
 ],
 "daysByLevel": [
-917,
+925,
 692,
 422,
 333
 ],
 "outsideByLevel": [
-4,
+5,
 1,
 0,
 1
@@ -9260,7 +9327,7 @@ null
 "sensitivity": [
 {
 "name": "Thresholds 20% tighter",
-"latestScore": 58,
+"latestScore": 59,
 "l4Episodes": [
 "Dot-com bust",
 "Global financial crisis",
@@ -9268,13 +9335,13 @@ null
 ],
 "outsideByLevel": [
 7,
-5,
+6,
 0,
 0
 ],
 "streaksByLevel": [
 23,
-22,
+23,
 11,
 9
 ],
@@ -9286,19 +9353,19 @@ null
 },
 {
 "name": "Current thresholds",
-"latestScore": 43,
+"latestScore": 46,
 "l4Episodes": [
 "Dot-com bust",
 "Global financial crisis"
 ],
 "outsideByLevel": [
-3,
+4,
 1,
 0,
 0
 ],
 "streaksByLevel": [
-24,
+25,
 10,
 5,
 6
@@ -9306,12 +9373,12 @@ null
 "alertVerdicts": {
 "early": 8,
 "confirm": 1,
-"false": 3
+"false": 4
 }
 },
 {
 "name": "Thresholds 20% looser",
-"latestScore": 32,
+"latestScore": 34,
 "l4Episodes": [
 "Dot-com bust",
 "Global financial crisis"
